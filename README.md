@@ -131,3 +131,7 @@ brand, a site for every city and their own mobile app - with restaurants that ge
 ---
 
 **Ready to fill more tables?** Start free at [uxo.bg](https://uxo.bg) - no card required.
+
+---
+
+UXO-BG is built by [ICYLOG](https://www.linkedin.com/company/icylog), a brand of Cotronika Ltd.
