@@ -103,7 +103,7 @@ reports that show what your marketing brings in. Several locations from one acco
 ## Coming next
 
 - **UXO POS** - a point of sale connected to your menu, tables, orders and kitchen, so the counter, the tables and
-  online orders all run in one system.
+  online orders all run in one system. Works even without internet and is fiscal-ready for Bulgaria.
 - **Google Business Profile** - publish your booking link on your Google listing, then see your Google reviews and
   answer them with AI help, right next to your bookings and orders.
 - **Your own branded mobile app** - your restaurant in the App Store and Google Play.
