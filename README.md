@@ -17,7 +17,7 @@ no commission on your own orders.
 | **1. QR menu** | A beautiful digital menu on every table | No more reprinting menus. Change a price in seconds. Every guest reads the menu in their own language. |
 | **2. Printed menus** | Print-ready menus, posters, booklets and table cards from the same menu | A professional printed menu that always matches the digital one - no designer, no retyping. |
 | **3. Ordering at the table** | Guests order and ask for the bill from their phone | Faster service, fewer mistakes, more tables per evening with the same team. |
-| **4. Pickup and delivery** | Your own online ordering on your own web address, with UXO-BG Courier, Wolt Drive, Paketiniz or self delivery | Sell online without giving away 20-30% to delivery apps. Your customers stay yours. |
+| **4. Pickup and delivery** | Your own online ordering on your own web address, with UXO Courier, Wolt Drive, Paketiniz or self delivery | Sell online without giving away 20-30% to delivery apps. Your customers stay yours. |
 | **5. Reservations and events** | Online booking 24/7, deposits, floor plan, events | Bookings while you sleep, fewer no-shows, sold-out event nights. |
 | **6. Social autopilot** | Facebook and Instagram posts that publish themselves | Your pages stay active every week, and you see which post brought which order or booking. |
 | **7. Marketplace and promotions** | A listing on the UXO-BG marketplace website and mobile app, promotions, promo codes | New guests find you, and quiet hours get busier. |
@@ -66,7 +66,7 @@ order from their own phones onto one bill. Orders go straight to the kitchen scr
 
 ### Your own online ordering
 Pickup, delivery and order-ahead on your own web address. Draw your delivery areas on a map, set the fee and
-minimum order per area, accept cards online, and let guests schedule orders days ahead. No drivers needed: our own UXO-BG Courier platform,
+minimum order per area, accept cards online, and let guests schedule orders days ahead. No drivers needed: our own UXO Courier platform,
 Wolt Drive or Paketiniz is called automatically when you accept an order - or use self delivery with your own drivers.
 [More about pickup and delivery](features/04-pickup-delivery.md)
 
@@ -102,7 +102,7 @@ reports that show what your marketing brings in. Several locations from one acco
 
 ## Coming next
 
-- **UXO-BG POS** - a point of sale connected to your menu, tables, orders and kitchen, so the counter, the tables and
+- **UXO POS** - a point of sale connected to your menu, tables, orders and kitchen, so the counter, the tables and
   online orders all run in one system.
 - **Google Business Profile** - publish your booking link on your Google listing, then see your Google reviews and
   answer them with AI help, right next to your bookings and orders.

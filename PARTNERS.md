@@ -20,7 +20,7 @@ You bring the local knowledge and the restaurants. UXO-BG brings everything else
   menus, table ordering, online orders, reservations and social autopilot.
 - **Fast onboarding.** Menus are imported from photos with AI and translated in one click, so a new restaurant can
   be live in a day.
-- **Delivery solved.** Use the UXO-BG Courier platform, connected courier companies or your own fleet, with delivery
+- **Delivery solved.** Use the UXO Courier platform, connected courier companies or your own fleet, with delivery
   areas and fees per city.
 - **Revenue from your market.** Sponsored placements, featured dishes and promotions for the restaurants in your
   cities, plus clear reporting of every order that came through your marketplace and your cities.

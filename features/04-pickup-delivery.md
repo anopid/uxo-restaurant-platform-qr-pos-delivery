@@ -26,7 +26,7 @@ order directly from you - on your own site, under your own brand - and you keep 
 
 No drivers? No problem. Choose who delivers, area by area:
 
-- **UXO-BG Courier** - our own courier platform. Professional drivers with a driver app, live dispatch on a map, and
+- **UXO Courier** - our own courier platform. Professional drivers with a driver app, live dispatch on a map, and
   cash on delivery handled for you.
 - **Wolt Drive** - Wolt couriers deliver the orders from your own site, under your brand.
 - **Paketiniz** - deliveries through the Paketiniz courier network.

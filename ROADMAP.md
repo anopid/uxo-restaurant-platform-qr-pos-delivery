@@ -4,7 +4,7 @@
 
 UXO-BG grows every month. These are the next big steps for restaurant owners.
 
-## UXO-BG POS
+## UXO POS
 
 A point of sale built into UXO-BG. The counter, the tables, the kitchen and your online orders in one system - one menu,
 one set of prices, one place to see every sale.

@@ -29,7 +29,7 @@ Ten: English, Bulgarian, Turkish, German, French, Greek, Polish, Romanian, Russi
 whole menu for you.
 
 **Do I need my own delivery drivers?**
-No. Orders can be delivered by UXO-BG Courier, our own courier platform, or by Wolt Drive or Paketiniz - the courier is
+No. Orders can be delivered by UXO Courier, our own courier platform, or by Wolt Drive or Paketiniz - the courier is
 called automatically when you accept the order. Self delivery with your own drivers is always available too - for every order or just some.
 
 **Can guests pay by card?**
