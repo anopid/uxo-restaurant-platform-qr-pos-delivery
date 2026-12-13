@@ -4,7 +4,7 @@
 
 **Your digital menu becomes a beautiful printed menu, poster or booklet - always up to date.**
 
-Many guests still love a menu in their hands, and every restaurant needs a menu in the window. With UXO you never
+Many guests still love a menu in their hands, and every restaurant needs a menu in the window. With UXO-BG you never
 retype a menu for the printer. The printed menu comes from the same dishes, prices and photos as your QR menu, so
 it is always correct the day you print it.
 

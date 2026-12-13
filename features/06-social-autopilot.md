@@ -4,7 +4,7 @@
 
 **Your Facebook and Instagram stay active every week, and you see what each post earns.**
 
-Every owner knows they should post more. Nobody has time during the season. The UXO social autopilot turns your
+Every owner knows they should post more. Nobody has time during the season. The UXO-BG social autopilot turns your
 own menu into posts and publishes them for you, on a schedule you choose.
 
 ## What you get

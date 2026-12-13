@@ -2,10 +2,10 @@
 
 # Reservations and events - a full restaurant every evening
 
-**Every empty table is a lost guest. UXO books them for you - day and night.**
+**Every empty table is a lost guest. UXO-BG books them for you - day and night.**
 
 Most restaurants lose guests at the worst moment: the phone rings during service, nobody picks up, and the guest
-books somewhere else. With UXO, guests book in seconds on your own booking page - on your website, on Instagram,
+books somewhere else. With UXO-BG, guests book in seconds on your own booking page - on your website, on Instagram,
 from a QR code - at any hour.
 
 ## What you get

@@ -10,7 +10,7 @@ Yes. Many restaurants start with a QR menu and switch on ordering, delivery, boo
 same system and the same login - nothing to rebuild.
 
 **Do I need to buy hardware?**
-No. UXO works in the browser on the phones, tablets and computers you already have, and prints on your existing
+No. UXO-BG works in the browser on the phones, tablets and computers you already have, and prints on your existing
 printers.
 
 **How fast can I go live?**
@@ -29,7 +29,7 @@ Ten: English, Bulgarian, Turkish, German, French, Greek, Polish, Romanian, Russi
 whole menu for you.
 
 **Do I need my own delivery drivers?**
-No. Orders can be delivered by UXO Courier, our own courier platform, or by Wolt Drive or Paketiniz - the courier is
+No. Orders can be delivered by UXO-BG Courier, our own courier platform, or by Wolt Drive or Paketiniz - the courier is
 called automatically when you accept the order. Self delivery with your own drivers is always available too - for every order or just some.
 
 **Can guests pay by card?**
@@ -38,7 +38,7 @@ Yes, for pickup, delivery, deposits and event tickets. At the table, guests pay 
 **Will my restaurant look like my brand?**
 Yes. Your logo, your colours, your photos, a choice of menu layouts and your own web address.
 
-**I have more than one location. Does UXO handle that?**
+**I have more than one location. Does UXO-BG handle that?**
 Yes. Each location has its own menu, hours, tables, delivery areas and team, all managed from one account.
 
 **Who owns my customers?**

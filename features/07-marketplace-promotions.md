@@ -4,16 +4,16 @@
 
 **Get found by new guests, and fill the hours that are usually slow.**
 
-## The UXO marketplace
+## The UXO-BG marketplace
 
-- **Get listed.** Your restaurant appears on the UXO marketplace, where people look for food by name, cuisine,
+- **Get listed.** Your restaurant appears on the UXO-BG marketplace, where people look for food by name, cuisine,
   area or on the map.
 - **Orders without the high commission.** Guests order from your listing for pickup or delivery.
 - **Found in many languages.** Your page is shown in the guest's language and can be found in search engines.
 - **In the marketplace app too.** Guests find you, order, pay and follow their delivery in the marketplace mobile
   app for Android and iPhone.
 - **Sponsored placements.** Want more attention? Boost your restaurant on the home page, in the listing or with a
-  featured dish, together with the UXO team - and see how many orders each campaign brought.
+  featured dish, together with the UXO-BG team - and see how many orders each campaign brought.
 
 ## Promotions that run on their own
 

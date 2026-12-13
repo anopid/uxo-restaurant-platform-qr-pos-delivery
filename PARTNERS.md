@@ -1,13 +1,13 @@
 **English** | [Български](PARTNERS.bg.md)
 
-# Become a UXO partner in your city or country
+# Become a UXO-BG partner in your city or country
 
 **Launch your own food marketplace - website and mobile app - on a platform that is already running.**
 
 We are looking for partners per country and per city: local entrepreneurs, delivery and courier companies, media and
 hospitality businesses who know their market and want to build a food brand there.
 
-You bring the local knowledge and the restaurants. UXO brings everything else.
+You bring the local knowledge and the restaurants. UXO-BG brings everything else.
 
 ## What you get as a partner
 
@@ -16,11 +16,11 @@ You bring the local knowledge and the restaurants. UXO brings everything else.
   promotions.
 - **Your own mobile app.** A marketplace app for Android and iPhone under your brand: guests browse restaurants,
   order, pay and follow their delivery.
-- **Restaurants ready to sell from day one.** Every restaurant you sign gets the full UXO platform: QR menu, printed
+- **Restaurants ready to sell from day one.** Every restaurant you sign gets the full UXO-BG platform: QR menu, printed
   menus, table ordering, online orders, reservations and social autopilot.
 - **Fast onboarding.** Menus are imported from photos with AI and translated in one click, so a new restaurant can
   be live in a day.
-- **Delivery solved.** Use the UXO Courier platform, connected courier companies or your own fleet, with delivery
+- **Delivery solved.** Use the UXO-BG Courier platform, connected courier companies or your own fleet, with delivery
   areas and fees per city.
 - **Revenue from your market.** Sponsored placements, featured dishes and promotions for the restaurants in your
   cities, plus clear reporting of every order that came through your marketplace and your cities.
@@ -31,7 +31,7 @@ You bring the local knowledge and the restaurants. UXO brings everything else.
 
 - **Proven technology.** The marketplace, the restaurant tools, payments, couriers and the mobile app are already
   live.
-- **A real offer for restaurants.** Restaurants join because UXO helps their whole business - not just because of
+- **A real offer for restaurants.** Restaurants join because UXO-BG helps their whole business - not just because of
   one more listing.
 - **Fair to restaurants.** Lower costs than the big delivery apps, so restaurants are happy to work with you.
 - **Room to grow.** Start with one city, add the next when you are ready. Several partners can work in one country,
