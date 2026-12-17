@@ -20,8 +20,12 @@ it is always correct the day you print it.
   for your own menu.
 - **Your brand kit, set once.** Save your logo, fonts, colours and paper once, and every new design starts in your
   brand.
-- **Any paper.** A4 or A5, portrait or landscape, and the colour of the paper you print on. Print booklets that fold
+- **Any paper.** A4, A5, A3, Letter or DL, portrait or landscape, and the colour of the paper you print on. Print booklets that fold
   in the middle, or double-sided pages with one photo across both pages.
+- **Fits the pages you have.** Tell it how many pages you want, and the menu gets a little smaller step by step
+  until it fits - and tells you the result, for example "2 pages at 90% size".
+- **A specials sheet in a minute.** Pick the dishes of the day or the week, add a date and a short note like
+  "Served 12:00 - 15:00", and print one page - with or without prices.
 - **Allergens done right.** Allergens are numbered with a clear legend of all 14 EU allergens at the end.
 - **A QR code on every printed menu.** Guests who pick up the paper menu can open the digital one - with photos and
   their own language - in one scan.

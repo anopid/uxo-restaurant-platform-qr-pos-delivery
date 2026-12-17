@@ -78,8 +78,9 @@ tickets and early-bird prices.
 [More about reservations and events](features/05-reservations-events.md)
 
 ### Marketing that runs itself
-Connect your Facebook page and Instagram once. UXO-BG creates branded pictures, carousels and short videos from your
-own dishes and posts them on a schedule: dish of the week, new on the menu, your top 5 of the month, a promotion
+Connect your Facebook page and Instagram once. UXO-BG creates branded pictures, carousels and short videos - your
+own video, a promotion video or an event video - from your own dishes, writes the post text for you and posts them
+on a schedule: dish of the week, new on the menu, your top 5 of the month, a promotion
 that starts today, "book your table for the weekend", your lunch menu in your printed design right before lunch. You approve or let them run. Then see exactly how many
 clicks, orders, bookings and how much revenue each post brought.
 [More about the social autopilot](features/06-social-autopilot.md)

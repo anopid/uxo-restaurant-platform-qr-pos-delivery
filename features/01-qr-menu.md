@@ -13,10 +13,16 @@ menu that is always correct, always clean and in their own language.
   with your logo and cover photo.
 - **Change anything in seconds.** A new price, a new dish, a seasonal special - it is live for every guest the
   moment you save. No reprint, no stickers over old prices.
+- **The whole menu in one table.** Quick edit shows every dish in one spreadsheet-like table: change prices, sizes,
+  names, availability and menus right in the cells, type in many new dishes one after another, and save everything
+  with one click. Not ready yet? Keep the changes as a draft and apply them later.
 - **Sold out? One tap.** The dish greys out on every phone right away, so nobody orders what the kitchen does
   not have.
 - **The right menu at the right time.** Breakfast, lunch and dinner menus appear and disappear on their own at
-  the hours you set.
+  the hours you set, with their own hours per location if you need them.
+- **Holidays and seasons, planned once.** Take a menu off for a holiday, or give it other hours for a few days or a
+  whole season. Your country's public holidays are added in one step, and a 14-day preview shows exactly when guests
+  can order.
 - **Ten languages.** Tourists and locals read the same menu in their own language. AI translates your whole
   menu in one click, and you can always edit a translation by hand.
 - **Allergens, sizes and extras made clear.** Every dish shows what it contains, which sizes it comes in and
